@@ -14,9 +14,9 @@ jobs:
         pythonversion: ['3.6', '3.7', '3.8']
 
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@v6
     - name: Set up Python ${{ matrix.pythonversion }}
-      uses: actions/setup-python@v2
+      uses: actions/setup-python@v6
       with:
         python-version: ${{ matrix.pythonversion }}
         architecture: x64
